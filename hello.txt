@@ -1,1 +1,2 @@
-"Hello king" 
+"Hello king01" 
+"sawadee"
